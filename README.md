@@ -6,7 +6,7 @@ Client-side, browser-to-browser encrypted messaging with minimal external infras
 
 **Live demo:** https://nlarchive.github.io/web-p2p-message/
 
-Built and maintained by [NLarchive](https://www.nlarchive.com/proyectos/), a software and web development company in Santiago, Chile.
+Built and maintained by [NLarchive](https://www.nlarchive.cl/proyectos/), a software and web development company in Santiago, Chile.
 
 ## Project Status
 
